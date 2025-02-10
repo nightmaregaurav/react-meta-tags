@@ -10,11 +10,11 @@ interface MetaTagsProps {
 
 const RenderMetaTags = (
   {
-    title = "Portfolio CMS",
-    description = "Website Created With Portfolio CMS Provided By Gaurav Nyaupane (NightmareGaurav).",
+    title = "",
+    description = "",
     image = "favicon.ico",
     currentUrl = window.location.href,
-    keywords = "portfolio, personal website, cms, gaurav nyaupane, nightmaregaurav",
+    keywords = "",
   }: MetaTagsProps
 ) => {
   keywords = keywords.split(",").map(keyword => keyword.trim()).join(", ") + `, ${title}`;
